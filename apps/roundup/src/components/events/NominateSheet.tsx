@@ -49,12 +49,15 @@ interface IPlaceItem {
 /** A message of the Suggest a place sheet, as its full translation key. */
 type TSuggestKey = `screens.event.suggest.${keyof typeof en.screens.event.suggest}`
 
-/** What an empty list says, for each tab and for the search results. */
-const EMPTY_KEYS: Record<'results' | TNominateTab, TSuggestKey> = {
+/**
+ * What an empty list says, for each tab and for the search results. The keys stay literal, since t()
+ * refuses the plural forms (`visits_one`, `visits_other`) that the whole TSuggestKey union includes.
+ */
+const EMPTY_KEYS = {
   favorites: 'screens.event.suggest.emptyFavorites',
   history: 'screens.event.suggest.emptyHistory',
   results: 'screens.event.suggest.emptyResults',
-}
+} as const satisfies Record<'results' | TNominateTab, TSuggestKey>
 
 /** How many placeholder rows show while a list loads. */
 const PLACEHOLDERS = 4
