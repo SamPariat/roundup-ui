@@ -68,7 +68,7 @@ class ModalFixtures {
             entry as
               | undefined
               | {
-                  /** The bottom padding. */
+                  /** The space the dialog leaves under its content. */
                   paddingBottom?: unknown
                 }
           )?.paddingBottom,

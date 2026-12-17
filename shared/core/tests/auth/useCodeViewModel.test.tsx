@@ -12,7 +12,7 @@ const PHONE = '+919876543210'
 
 /** The view model and the session beside it, so a test can see sign-in happen. */
 interface IBoth {
-  /** The session. */
+  /** Shows whether a verified code signed the person in. */
   session: ReturnType<typeof useSession>
   /** The code view model. */
   vm: ReturnType<typeof useCodeViewModel>

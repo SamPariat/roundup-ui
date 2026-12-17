@@ -30,6 +30,7 @@ export const VenuePhotoGrid = ({ photos }: IVenuePhotoGridProps): null | ReactEl
     <View className="h-82 flex-row gap-2 overflow-hidden rounded-2xl">
       <Photo className="h-full flex-1 bg-bg-sunken" credit={first.credit} src={first.src} />
       {rest.length === 0 ? null : (
+        // eslint-disable-next-line better-tailwindcss/enforce-shorthand-classes -- react-native-css has no place-content, so the shorthand would drop both on native
         <View className="h-full flex-1 flex-row flex-wrap content-between justify-between">
           {rest.slice(0, SMALL).map((photo) => (
             <Photo

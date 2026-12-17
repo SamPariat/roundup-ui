@@ -145,7 +145,7 @@ const HALF_DAY_MINUTES = 720
 
 /** A day of the grid with what does not change while its month is on show. */
 interface IDayCell {
-  /** The day. */
+  /** What picking the cell selects. */
   day: Date
   /** The day's number. */
   text: string

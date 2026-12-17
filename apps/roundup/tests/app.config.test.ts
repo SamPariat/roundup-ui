@@ -14,7 +14,7 @@ interface IConfigModule {
 
 /** The dark variant of the splash options. */
 interface IDarkSplash {
-  /** The background color. */
+  /** The color behind the logo in dark mode. */
   backgroundColor: string
   /** The image path. */
   image: string

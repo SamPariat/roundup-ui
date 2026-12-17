@@ -13,7 +13,7 @@ interface IEnvelope<T> {
 
 /** A payload with an id. */
 interface IIdentified {
-  /** The id. */
+  /** Read back to show the body came through parsed. */
   id: string
 }
 

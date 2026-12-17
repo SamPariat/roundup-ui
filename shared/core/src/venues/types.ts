@@ -113,9 +113,9 @@ export interface IVenueReview {
 
 /** A squad the person may save a venue in, and whether it is saved there. */
 export interface ISavedIn {
-  /** The squad's ID. */
+  /** Which squad saving or unsaving the venue goes to; also picks its avatar's tint. */
   squadId: string
-  /** The squad's name. */
+  /** The title the save list and the venue's saved-in line show. */
   squadName: string
   /** True when the person saved the venue in this squad. */
   saved: boolean
