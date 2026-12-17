@@ -57,6 +57,8 @@ make web               # the app on http://localhost:8081
 
 To use the backend, start the Go services from [roundup-monorepo](https://github.com/SamPariat/roundup) (`make services-up`). The app expects the gateway at `EXPO_PUBLIC_API_URL`, which is `http://localhost:8080` in `.env.beta`.
 
+`make services-up` also starts Prometheus, Grafana and Loki. When a call fails with the generic error, the message quotes the gateway's `X-Request-ID`: paste it into Grafana's **Request logs** dashboard (http://localhost:3000/d/roundup-request-logs) to see that request's lines from the gateway and every service it reached.
+
 `APP_ENV` is `beta` or `prod`, the same names the backend uses: `make web APP_ENV=prod`. `scripts/with-env.sh` loads `apps/roundup/.env.<APP_ENV>` before Expo starts; `app.config.ts` only returns the config object.
 
 ### iOS and Android
