@@ -34,7 +34,7 @@ export interface IExploreQuery extends TQuery {
 
 /** The parameters the squad screen takes. */
 interface ISquadParams extends TQuery {
-  /** The squad's ID. */
+  /** Which squad the page shows. */
   squadId: string
   /** The squad's name, which the header shows as the page's title. */
   title?: string
@@ -60,7 +60,7 @@ interface IVenueParams extends TQuery {
 
 /** The parameter the event screen needs. */
 interface IEventParams extends TQuery {
-  /** The event's ID. */
+  /** Which event the page shows. */
   eventId: string
   /** The event's name, which the header shows as the page's title. */
   title?: string

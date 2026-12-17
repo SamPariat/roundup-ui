@@ -15,9 +15,9 @@ export interface IStubMember {
 
 /** A squad the stubbed backend holds. */
 export interface IStubSquad {
-  /** The squad's ID. */
+  /** What the squad's routes are keyed on. */
   id: string
-  /** The squad's name. */
+  /** The title its card and page show. */
   name: string
   /** Its members, which include the signed-in person, ID `u1`, when they are in it. */
   members: IStubMember[]
@@ -25,9 +25,9 @@ export interface IStubSquad {
 
 /** A person the contacts lookup can find. */
 interface IStubUser {
-  /** The user's ID. */
+  /** Becomes the member ID when the person is added to a squad. */
   id: string
-  /** The user's name. */
+  /** What the lookup shows for the person. */
   name: string
   /** The number in E.164. */
   phone: string
@@ -226,7 +226,7 @@ export class SquadBackend {
     context: {
       /** The parsed request body. */
       body: Record<string, string> | undefined
-      /** The squad. */
+      /** The squad the path names, whose members change. */
       squad: IStubSquad
       /** Every squad. */
       squads: IStubSquad[]

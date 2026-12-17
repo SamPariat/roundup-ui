@@ -15,11 +15,11 @@ export interface IStubNomination {
 
 /** An event the stubbed backend holds. */
 export interface IStubEvent {
-  /** The event's ID. */
+  /** What the event's routes are keyed on. */
   id: string
   /** The squad it belongs to. */
   squadId: string
-  /** The event's name. */
+  /** The title its card and page show. */
   name: string
   /** DRINKS, DINING or BOTH. */
   type: string

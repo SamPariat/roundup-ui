@@ -112,7 +112,7 @@ export interface IDateField {
   dayLabel: (date: Date) => string
   /**
    * Writes the number of a day for the picker's grid.
-   * @param date - The day.
+   * @param date - The day whose cell is being drawn.
    * @returns The day of the month, such as "7".
    */
   dayText: (date: Date) => string
