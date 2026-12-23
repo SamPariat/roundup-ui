@@ -2,13 +2,13 @@
 
 # Static web build served by static-web-server (settings in infra/sws.toml). Build from the repo root:
 #   docker build --build-arg EXPO_PUBLIC_API_URL=http://localhost:8080 .
-ARG NODE_VERSION=26.13.0
+ARG NODE_VERSION=26.15.1
 
 FROM node:${NODE_VERSION}-alpine AS base
 # pnpm is pinned by "packageManager" in package.json; corepack fetches that exact version.
 # Node 25 and later no longer ship corepack, so it is installed from npm (pinned).
 # bash runs the scripts in scripts/ (the app's pnpm scripts call them); alpine ships only busybox sh.
-RUN apk add --no-cache bash && npm install --global corepack@0.36.0 && corepack enable
+RUN apk add --no-cache bash && npm install --global corepack@0.37.0 && corepack enable
 WORKDIR /repo
 
 # Layer 1: every dependency, downloaded from the lockfile alone, so it is cached until the lockfile changes.

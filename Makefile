@@ -40,7 +40,7 @@ DEVICE ?=
 
 # Installs the exact versions in pnpm-lock.yaml. Needs the Node in .nvmrc. Node 25+ does not ship corepack, so it is installed from npm first.
 install:
-	npm install --global corepack@0.36.0
+	npm install --global corepack@0.37.0
 	corepack enable
 	pnpm install --frozen-lockfile
 
