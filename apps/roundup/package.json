@@ -71,5 +71,12 @@
     "routes": "CI=1 ../../scripts/with-env.sh expo customize tsconfig.json",
     "typecheck": "pnpm run routes && tsc --noEmit",
     "test": "jest"
+  },
+  "expo": {
+    "install": {
+      "exclude": [
+        "expo-router"
+      ]
+    }
   }
 }
