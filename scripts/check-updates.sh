@@ -26,7 +26,7 @@ held_back() {
     @eslint/js) echo 'moves with eslint' ;;
     nativewind) echo 'NativeWind 5 is a release candidate; the latest tag is the old 4.x line' ;;
     react-native-css) echo 'release candidate that NativeWind 5 needs' ;;
-    expo-router) echo '58.1 leaves a signed-in launch at /sign-in on a blank "/" (tests/components/AuthStack.test.tsx); also excluded from expo install --check in both apps' ;;
+    expo-router) echo '58.1 leaves a signed-in launch at /sign-in on a blank "/" (tests/components/AuthStack.test.tsx); expo/expo#55445, fixed by #55455. Once released, also delete expo.install.exclude in both apps' ;;
     typescript) echo 'typescript-eslint supports TypeScript below 6.1 only' ;;
     @types/node) echo 'kept on the Node major in .nvmrc' ;;
     jest) echo 'moves with jest-expo' ;;
