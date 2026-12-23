@@ -225,7 +225,7 @@ make setup
 make docker-up         # http://localhost:8081
 ```
 
-The image is built in stages: install from the lockfile, `expo export --platform web`, then the official `joseluisq/static-web-server:2.44.1-alpine` image (pinned) with the export in `/public` and `infra/sws.toml` as `/etc/sws.toml`. There is no custom server code. It runs as the image's non-root `sws` user on port 3000 (compose maps `8081:3000`).
+The image is built in stages: install from the lockfile, `expo export --platform web`, then the official `joseluisq/static-web-server:2.44.4-alpine` image (pinned) with the export in `/public` and `infra/sws.toml` as `/etc/sws.toml`. There is no custom server code. It runs as the image's non-root `sws` user on port 3000 (compose maps `8081:3000`).
 
 `infra/sws.toml` makes it behave like this:
 
