@@ -20,11 +20,9 @@ pnpm workspace: `apps/roundup` (the app), `apps/catalog` (the component catalog)
 
 ## Agents (new features and cleanup)
 
-Run 2 subagents in parallel:
+- First 2-3 Sonnet 5.6 (`claude-sonnet-5-6`) subagents, effort medium, in parallel: they read and write the code, tests, i18n copy and docs. Give each its own files, so no two edit the same one.
+- Then 1 Opus 5.6 (`claude-opus-5-6`) subagent, effort high: a read-only reviewer for correctness, security and simplification.
 
-- Opus 5.5 (`claude-opus-5-5`), effort high: core logic and design (state, hooks, view models, `shared/core`); when cleaning, correctness review.
-- Sonnet 5.5 (`claude-sonnet-5-5`), effort medium: wiring, tests, i18n copy, docs; when cleaning, simplification and lint.
+For a screen, download its boards (including the loading and in-flight states) from the "Roundup UI draft" design artifact and give every agent the local paths: they cannot open the artifact themselves.
 
-For a screen, download its boards (including the loading and in-flight states) from the "Roundup UI draft" design artifact and give both agents the local paths: they cannot open the artifact themselves.
-
-Then apply their findings and rerun `make check`.
+Then apply the reviewer's findings and rerun `make check`.
